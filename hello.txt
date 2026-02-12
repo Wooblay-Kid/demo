@@ -1,0 +1,3 @@
+Hello from the Wooblay gating system test!
+This is a simple text file to test git workflows.
+Created by an AI agent through the approval gate.
